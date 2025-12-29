@@ -1,0 +1,50 @@
+
+
+.faculty-profile-container {
+  padding: 40px 0;
+}
+
+.faculty-profile-wrapper {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.faculty-profile-image {
+  width: 280px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.faculty-profile-content {
+  flex: 1;
+}
+
+.faculty-profile-name {
+  margin-bottom: 16px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.faculty-info {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.faculty-subjects {
+  margin-top: 12px;
+}
+
+.faculty-subjects-title {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.faculty-subjects-text {
+  color: #555;
+}
+
+.faculty-career {
+  margin-top: 12px;
+  line-height: 1.6;
+}

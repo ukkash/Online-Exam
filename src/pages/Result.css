@@ -1,0 +1,176 @@
+.page-title {
+    margin-bottom: 24px;
+}
+
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.summary-card {
+    padding: 20px;
+    text-align: center;
+}
+
+.card--info {
+    background: #f0f9ff;
+    border-left: 4px solid #0ea5e9;
+}
+
+.card--success {
+    background: #f0fdf4;
+    border-left: 4px solid #22c55e;
+}
+
+.card--danger {
+    background: #fef2f2;
+    border-left: 4px solid #ef4444;
+}
+
+.card--warn {
+    background: #fff7ed;
+    border-left: 4px solid #ff7a18;
+}
+
+.summary-number {
+    margin: 0 0 8px;
+    color: inherit;
+    font-size: 24px;
+}
+
+.summary-label {
+    margin: 0;
+    color: #666;
+}
+
+.bar-card {
+    padding: 24px;
+}
+
+.bar-chart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    height: 300px;
+    gap: 32px;
+}
+
+.bar-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.bar {
+    width: 100%;
+    border-radius: 8px 8px 0 0;
+    min-height: 40px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    padding-bottom: 8px;
+    height: var(--bar-h, 40px);
+}
+
+.bar-label {
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+.xaxis {
+    border-top: 2px solid #e5e7eb;
+    margin-top: 16px;
+    padding-top: 12px;
+    text-align: center;
+    color: #666;
+    font-size: 12px;
+}
+
+.exams-overview .exam-item {
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.exams-overview {
+    margin-top: 24px;
+}
+
+.section-sub {
+    margin-bottom: 24px;
+}
+
+.exams-grid {
+    display: grid;
+    gap: 12px;
+}
+
+.exam-item h4 {
+    margin: 0 0 4px;
+}
+
+.exam-item p {
+    margin: 0;
+    font-size: 12px;
+    color: #666;
+}
+
+.num-info {
+    color: #0284c7;
+    font-size: 24px;
+}
+
+.num-success {
+    color: #16a34a;
+    font-size: 24px;
+}
+
+.num-danger {
+    color: #dc2626;
+    font-size: 24px;
+}
+
+.num-warn {
+    color: #ff7a18;
+    font-size: 24px;
+}
+
+.bar--info {
+    background: linear-gradient(135deg, #3b82f6, #0ea5e9);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.bar--success {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
+}
+
+.bar--danger {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+.label-info {
+    color: #0284c7;
+}
+
+.label-success {
+    color: #16a34a;
+}
+
+.label-danger {
+    color: #dc2626;
+}
+
+.section-sub-small {
+    margin-bottom: 16px;
+}

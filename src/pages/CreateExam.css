@@ -1,0 +1,62 @@
+.create-grid {
+    display: grid;
+    gap: 8px;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.question-box {
+    border: 1px solid #e5e7eb;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.centered {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.question-item {
+    padding: 8px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.save-btn {
+    margin-top: 6px;
+}
+
+.create-title {
+    text-align: center;
+}
+
+.question-item .options {
+    margin-top: 6px;
+}
+
+.question-item .answer {
+    margin-top: 6px;
+    color: green;
+}
+
+.grade-selector {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.grade-selector label {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.grade-selector select {
+    padding: 10px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: white;
+    cursor: pointer;
+    font-family: inherit;
+}

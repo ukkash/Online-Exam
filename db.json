@@ -1,0 +1,248 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Teacher One",
+      "email": "teacher@test.com",
+      "password": "1234",
+      "role": "teacher"
+    },
+    {
+      "id": "2",
+      "name": "Student One",
+      "email": "student@test.com",
+      "password": "1234",
+      "role": "student"
+    },
+    {
+      "id": "3",
+      "name": "teacher321",
+      "email": "teacher321@gmail.com",
+      "password": "teacher321",
+      "role": "teacher"
+    },
+    {
+      "id": "4",
+      "name": "ukkash25",
+      "email": "ukkash25@gmail.com",
+      "password": "ukkash25",
+      "role": "student"
+    },
+    {
+      "id": "5",
+      "name": "aju23",
+      "email": "aju23@gmail.com",
+      "password": "aju123456",
+      "role": "teacher"
+    },
+    {
+      "id": 6,
+      "name": "teacher",
+      "email": "teacher@biogmail.com",
+      "password": "teacher123",
+      "role": "teacher",
+      "grade": null
+    }
+  ],
+  "exams": [
+    {
+      "id": "1",
+      "title": "React Basics",
+      "duration": 60,
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is React?",
+          "options": [
+            "JavaScript library",
+            "Database",
+            "Operating System",
+            "Compiler"
+          ],
+          "answer": "JavaScript library"
+        }
+      ]
+    },
+    {
+      "id": "fc9b",
+      "title": "aa",
+      "duration": 60,
+      "questions": [
+        {
+          "question": "aa",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "2"
+        }
+      ]
+    },
+    {
+      "id": "08dd",
+      "title": "bio",
+      "grade": 8,
+      "duration": 60,
+      "questions": [
+        {
+          "question": "One among the following is an extinct animal.",
+          "options": [
+            "Quagga",
+            "Malabar civet cat",
+            "Nilgiri Tahr",
+            "Malabar hornbill"
+          ],
+          "answer": "Quagga"
+        }
+      ]
+    },
+    {
+      "id": "6bfd",
+      "title": "hgcygv",
+      "grade": 8,
+      "duration": 60,
+      "questions": [
+        {
+          "question": "jghvg",
+          "options": [
+            "jgcvg",
+            "ghchgc",
+            "jhvj",
+            "jhvh"
+          ],
+          "answer": "jgcvg"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "f1ff",
+      "examId": "fc9b",
+      "student": "student",
+      "answers": [
+        {
+          "questionId": 0,
+          "answer": "2"
+        }
+      ],
+      "score": 1,
+      "total": 1,
+      "submittedAt": "2025-12-16T03:58:04.194Z"
+    },
+    {
+      "id": "30ff",
+      "examId": "1",
+      "student": "student",
+      "answers": [
+        {
+          "questionId": 1,
+          "answer": "JavaScript library"
+        }
+      ],
+      "score": 1,
+      "total": 1,
+      "submittedAt": "2025-12-16T04:29:16.086Z"
+    },
+    {
+      "id": "2240",
+      "examId": "fc9b",
+      "student": "student",
+      "answers": [
+        {
+          "questionId": 0,
+          "answer": "2"
+        }
+      ],
+      "score": 1,
+      "total": 1,
+      "submittedAt": "2025-12-16T04:29:23.120Z"
+    },
+    {
+      "id": "b303",
+      "examId": "fc9b",
+      "student": "student",
+      "answers": [
+        {
+          "questionId": 0,
+          "answer": ""
+        }
+      ],
+      "score": 0,
+      "total": 1,
+      "submittedAt": "2025-12-16T04:29:32.639Z"
+    },
+    {
+      "id": "bfbe",
+      "examId": "08dd",
+      "student": "ukkash25@gmail.com",
+      "answers": [
+        {
+          "questionId": 0,
+          "answer": "Quagga"
+        }
+      ],
+      "score": 1,
+      "total": 1,
+      "submittedAt": "2025-12-17T06:14:23.310Z"
+    },
+    {
+      "id": "6ec8",
+      "examId": "08dd",
+      "student": "ukkash25@gmail.com",
+      "answers": [
+        {
+          "questionId": 0,
+          "answer": "Quagga"
+        }
+      ],
+      "score": 1,
+      "total": 1,
+      "submittedAt": "2025-12-17T13:11:07.979Z"
+    },
+    {
+      "id": "573b",
+      "examId": "1",
+      "student": "ukkash25@gmail.com",
+      "answers": [
+        {
+          "questionId": 1,
+          "answer": "JavaScript library"
+        }
+      ],
+      "score": 1,
+      "total": 1,
+      "submittedAt": "2025-12-18T05:47:31.455Z"
+    },
+    {
+      "id": "b9bd",
+      "examId": "6bfd",
+      "student": "ukkash25@gmail.com",
+      "answers": [
+        {
+          "questionId": 0,
+          "answer": "jgcvg"
+        }
+      ],
+      "score": 1,
+      "total": 1,
+      "submittedAt": "2025-12-18T05:49:09.848Z"
+    },
+    {
+      "id": "16ab",
+      "examId": "1",
+      "student": "ukkash25@gmail.com",
+      "answers": [
+        {
+          "questionId": 1,
+          "answer": "JavaScript library"
+        }
+      ],
+      "score": 1,
+      "total": 1,
+      "submittedAt": "2025-12-25T06:02:38.457Z"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+.auth-container {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.auth-card {
+    padding: 24px;
+}
+
+.toggle-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.toggle-btn {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    color: #000;
+    cursor: pointer;
+    border: 1px solid #e5e7eb;
+    background: white;
+}
+
+.toggle-btn.active {
+    border: 2px solid #ff7a18;
+    background: #fff7f0;
+}
+
+.error-box {
+    color: red;
+    margin-bottom: 12px;
+    padding: 8px;
+    background: #fee;
+    border-radius: 6px;
+}
+
+.input-full {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+}
+
+.input-full.long {
+    margin-bottom: 14px;
+}
+
+.primary-btn {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px;
+    border-radius: 8px;
+    background: #ff7a18;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.auth-note {
+    margin-top: 12px;
+    opacity: 0.8;
+    font-size: 14px;
+    text-align: center;
+}
+
+.link-accent {
+    color: #ff7a18;
+    text-decoration: none;
+}
+
+.card-title {
+    margin-bottom: 8px;
+}

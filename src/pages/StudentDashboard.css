@@ -1,0 +1,20 @@
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.page-title {
+    margin: 0;
+}
+
+.exams-grid {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.exam-card {
+    padding: 16px;
+}

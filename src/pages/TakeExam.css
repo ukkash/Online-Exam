@@ -1,0 +1,27 @@
+.exam-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.time-left {
+    color: red;
+    font-weight: 700;
+}
+
+.question-block {
+    margin-top: 12px;
+}
+
+.option-label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.question-wrapper {
+    margin-top: 12px;
+}
+
+.submit-btn {
+    margin-top: 20px;
+}
